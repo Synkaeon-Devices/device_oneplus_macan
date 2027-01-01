@@ -13,7 +13,7 @@ $(call inherit-product, device/oneplus/macan/device.mk)
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
-# Evolution X
+# Synkaeon
 BYPASS_CHARGE_SUPPORTED := true
 TARGET_HAS_UDFPS := true
 
