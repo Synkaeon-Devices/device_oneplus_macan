@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Maintainer of the build, on the Android version screen -->
+    <string name="build_maintainer_summary" translatable="false">paulblazer15</string>
+    <string name="build_maintainer_url" translatable="false">https://github.com/paulblazer15</string>
+</resources>
