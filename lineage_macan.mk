@@ -15,6 +15,7 @@ $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Synkaeon
 BYPASS_CHARGE_SUPPORTED := true
+SYNK_BUILD_TYPE := Official
 TARGET_HAS_UDFPS := true
 
 PRODUCT_NAME := lineage_macan
